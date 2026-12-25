@@ -11,6 +11,22 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcerternityRouteImport } from './routes/acerternity'
+import { Route as ArkUiRouteImport } from './routes/ark-ui'
+import { Route as BaseUiRouteImport } from './routes/base-ui'
+import { Route as ChakraUiRouteImport } from './routes/chakra-ui'
+import { Route as HerouiRouteImport } from './routes/heroui'
+import { Route as MagicUiRouteImport } from './routes/magic-ui'
+import { Route as RadixUiRouteImport } from './routes/radix-ui'
+import { Route as UntitledUiRouteImport } from './routes/untitled-ui'
+import { Route as MantineIndexRouteImport } from './routes/mantine/index'
+import { Route as MantineBlocksRouteImport } from './routes/mantine/blocks'
+import { Route as MantineComponentsRouteImport } from './routes/mantine/components'
+import { Route as MuiIndexRouteImport } from './routes/mui/index'
+import { Route as MuiComponentsRouteImport } from './routes/mui/components'
+import { Route as MuiTemplatesRouteImport } from './routes/mui/templates'
+import { Route as ReactAriaIndexRouteImport } from './routes/react-aria/index'
+import { Route as ReactAriaComponentsRouteImport } from './routes/react-aria/components'
+import { Route as ReactAriaExamplesRouteImport } from './routes/react-aria/examples'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +38,230 @@ const AcerternityRoute = AcerternityRouteImport.update({
   path: '/acerternity',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArkUiRoute = ArkUiRouteImport.update({
+  id: '/ark-ui',
+  path: '/ark-ui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BaseUiRoute = BaseUiRouteImport.update({
+  id: '/base-ui',
+  path: '/base-ui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChakraUiRoute = ChakraUiRouteImport.update({
+  id: '/chakra-ui',
+  path: '/chakra-ui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HerouiRoute = HerouiRouteImport.update({
+  id: '/heroui',
+  path: '/heroui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MagicUiRoute = MagicUiRouteImport.update({
+  id: '/magic-ui',
+  path: '/magic-ui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RadixUiRoute = RadixUiRouteImport.update({
+  id: '/radix-ui',
+  path: '/radix-ui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UntitledUiRoute = UntitledUiRouteImport.update({
+  id: '/untitled-ui',
+  path: '/untitled-ui',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MantineIndexRoute = MantineIndexRouteImport.update({
+  id: '/mantine/',
+  path: '/mantine/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MantineBlocksRoute = MantineBlocksRouteImport.update({
+  id: '/mantine/blocks',
+  path: '/mantine/blocks',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MantineComponentsRoute = MantineComponentsRouteImport.update({
+  id: '/mantine/components',
+  path: '/mantine/components',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MuiIndexRoute = MuiIndexRouteImport.update({
+  id: '/mui/',
+  path: '/mui/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MuiComponentsRoute = MuiComponentsRouteImport.update({
+  id: '/mui/components',
+  path: '/mui/components',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MuiTemplatesRoute = MuiTemplatesRouteImport.update({
+  id: '/mui/templates',
+  path: '/mui/templates',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReactAriaIndexRoute = ReactAriaIndexRouteImport.update({
+  id: '/react-aria/',
+  path: '/react-aria/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReactAriaComponentsRoute = ReactAriaComponentsRouteImport.update({
+  id: '/react-aria/components',
+  path: '/react-aria/components',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReactAriaExamplesRoute = ReactAriaExamplesRouteImport.update({
+  id: '/react-aria/examples',
+  path: '/react-aria/examples',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/acerternity': typeof AcerternityRoute
+  '/ark-ui': typeof ArkUiRoute
+  '/base-ui': typeof BaseUiRoute
+  '/chakra-ui': typeof ChakraUiRoute
+  '/heroui': typeof HerouiRoute
+  '/magic-ui': typeof MagicUiRoute
+  '/radix-ui': typeof RadixUiRoute
+  '/untitled-ui': typeof UntitledUiRoute
+  '/mantine/blocks': typeof MantineBlocksRoute
+  '/mantine/components': typeof MantineComponentsRoute
+  '/mui/components': typeof MuiComponentsRoute
+  '/mui/templates': typeof MuiTemplatesRoute
+  '/react-aria/components': typeof ReactAriaComponentsRoute
+  '/react-aria/examples': typeof ReactAriaExamplesRoute
+  '/mantine/': typeof MantineIndexRoute
+  '/mui/': typeof MuiIndexRoute
+  '/react-aria/': typeof ReactAriaIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/acerternity': typeof AcerternityRoute
+  '/ark-ui': typeof ArkUiRoute
+  '/base-ui': typeof BaseUiRoute
+  '/chakra-ui': typeof ChakraUiRoute
+  '/heroui': typeof HerouiRoute
+  '/magic-ui': typeof MagicUiRoute
+  '/radix-ui': typeof RadixUiRoute
+  '/untitled-ui': typeof UntitledUiRoute
+  '/mantine/blocks': typeof MantineBlocksRoute
+  '/mantine/components': typeof MantineComponentsRoute
+  '/mui/components': typeof MuiComponentsRoute
+  '/mui/templates': typeof MuiTemplatesRoute
+  '/react-aria/components': typeof ReactAriaComponentsRoute
+  '/react-aria/examples': typeof ReactAriaExamplesRoute
+  '/mantine': typeof MantineIndexRoute
+  '/mui': typeof MuiIndexRoute
+  '/react-aria': typeof ReactAriaIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/acerternity': typeof AcerternityRoute
+  '/ark-ui': typeof ArkUiRoute
+  '/base-ui': typeof BaseUiRoute
+  '/chakra-ui': typeof ChakraUiRoute
+  '/heroui': typeof HerouiRoute
+  '/magic-ui': typeof MagicUiRoute
+  '/radix-ui': typeof RadixUiRoute
+  '/untitled-ui': typeof UntitledUiRoute
+  '/mantine/blocks': typeof MantineBlocksRoute
+  '/mantine/components': typeof MantineComponentsRoute
+  '/mui/components': typeof MuiComponentsRoute
+  '/mui/templates': typeof MuiTemplatesRoute
+  '/react-aria/components': typeof ReactAriaComponentsRoute
+  '/react-aria/examples': typeof ReactAriaExamplesRoute
+  '/mantine/': typeof MantineIndexRoute
+  '/mui/': typeof MuiIndexRoute
+  '/react-aria/': typeof ReactAriaIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/acerternity'
+  fullPaths:
+    | '/'
+    | '/acerternity'
+    | '/ark-ui'
+    | '/base-ui'
+    | '/chakra-ui'
+    | '/heroui'
+    | '/magic-ui'
+    | '/radix-ui'
+    | '/untitled-ui'
+    | '/mantine/blocks'
+    | '/mantine/components'
+    | '/mui/components'
+    | '/mui/templates'
+    | '/react-aria/components'
+    | '/react-aria/examples'
+    | '/mantine/'
+    | '/mui/'
+    | '/react-aria/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/acerternity'
-  id: '__root__' | '/' | '/acerternity'
+  to:
+    | '/'
+    | '/acerternity'
+    | '/ark-ui'
+    | '/base-ui'
+    | '/chakra-ui'
+    | '/heroui'
+    | '/magic-ui'
+    | '/radix-ui'
+    | '/untitled-ui'
+    | '/mantine/blocks'
+    | '/mantine/components'
+    | '/mui/components'
+    | '/mui/templates'
+    | '/react-aria/components'
+    | '/react-aria/examples'
+    | '/mantine'
+    | '/mui'
+    | '/react-aria'
+  id:
+    | '__root__'
+    | '/'
+    | '/acerternity'
+    | '/ark-ui'
+    | '/base-ui'
+    | '/chakra-ui'
+    | '/heroui'
+    | '/magic-ui'
+    | '/radix-ui'
+    | '/untitled-ui'
+    | '/mantine/blocks'
+    | '/mantine/components'
+    | '/mui/components'
+    | '/mui/templates'
+    | '/react-aria/components'
+    | '/react-aria/examples'
+    | '/mantine/'
+    | '/mui/'
+    | '/react-aria/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AcerternityRoute: typeof AcerternityRoute
+  ArkUiRoute: typeof ArkUiRoute
+  BaseUiRoute: typeof BaseUiRoute
+  ChakraUiRoute: typeof ChakraUiRoute
+  HerouiRoute: typeof HerouiRoute
+  MagicUiRoute: typeof MagicUiRoute
+  RadixUiRoute: typeof RadixUiRoute
+  UntitledUiRoute: typeof UntitledUiRoute
+  MantineBlocksRoute: typeof MantineBlocksRoute
+  MantineComponentsRoute: typeof MantineComponentsRoute
+  MuiComponentsRoute: typeof MuiComponentsRoute
+  MuiTemplatesRoute: typeof MuiTemplatesRoute
+  ReactAriaComponentsRoute: typeof ReactAriaComponentsRoute
+  ReactAriaExamplesRoute: typeof ReactAriaExamplesRoute
+  MantineIndexRoute: typeof MantineIndexRoute
+  MuiIndexRoute: typeof MuiIndexRoute
+  ReactAriaIndexRoute: typeof ReactAriaIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +280,140 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcerternityRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ark-ui': {
+      id: '/ark-ui'
+      path: '/ark-ui'
+      fullPath: '/ark-ui'
+      preLoaderRoute: typeof ArkUiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/base-ui': {
+      id: '/base-ui'
+      path: '/base-ui'
+      fullPath: '/base-ui'
+      preLoaderRoute: typeof BaseUiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/chakra-ui': {
+      id: '/chakra-ui'
+      path: '/chakra-ui'
+      fullPath: '/chakra-ui'
+      preLoaderRoute: typeof ChakraUiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/heroui': {
+      id: '/heroui'
+      path: '/heroui'
+      fullPath: '/heroui'
+      preLoaderRoute: typeof HerouiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/magic-ui': {
+      id: '/magic-ui'
+      path: '/magic-ui'
+      fullPath: '/magic-ui'
+      preLoaderRoute: typeof MagicUiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/radix-ui': {
+      id: '/radix-ui'
+      path: '/radix-ui'
+      fullPath: '/radix-ui'
+      preLoaderRoute: typeof RadixUiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/untitled-ui': {
+      id: '/untitled-ui'
+      path: '/untitled-ui'
+      fullPath: '/untitled-ui'
+      preLoaderRoute: typeof UntitledUiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mantine/': {
+      id: '/mantine/'
+      path: '/mantine'
+      fullPath: '/mantine/'
+      preLoaderRoute: typeof MantineIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mantine/blocks': {
+      id: '/mantine/blocks'
+      path: '/mantine/blocks'
+      fullPath: '/mantine/blocks'
+      preLoaderRoute: typeof MantineBlocksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mantine/components': {
+      id: '/mantine/components'
+      path: '/mantine/components'
+      fullPath: '/mantine/components'
+      preLoaderRoute: typeof MantineComponentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mui/': {
+      id: '/mui/'
+      path: '/mui'
+      fullPath: '/mui/'
+      preLoaderRoute: typeof MuiIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mui/components': {
+      id: '/mui/components'
+      path: '/mui/components'
+      fullPath: '/mui/components'
+      preLoaderRoute: typeof MuiComponentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mui/templates': {
+      id: '/mui/templates'
+      path: '/mui/templates'
+      fullPath: '/mui/templates'
+      preLoaderRoute: typeof MuiTemplatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/react-aria/': {
+      id: '/react-aria/'
+      path: '/react-aria'
+      fullPath: '/react-aria/'
+      preLoaderRoute: typeof ReactAriaIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/react-aria/components': {
+      id: '/react-aria/components'
+      path: '/react-aria/components'
+      fullPath: '/react-aria/components'
+      preLoaderRoute: typeof ReactAriaComponentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/react-aria/examples': {
+      id: '/react-aria/examples'
+      path: '/react-aria/examples'
+      fullPath: '/react-aria/examples'
+      preLoaderRoute: typeof ReactAriaExamplesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AcerternityRoute: AcerternityRoute,
+  ArkUiRoute: ArkUiRoute,
+  BaseUiRoute: BaseUiRoute,
+  ChakraUiRoute: ChakraUiRoute,
+  HerouiRoute: HerouiRoute,
+  MagicUiRoute: MagicUiRoute,
+  RadixUiRoute: RadixUiRoute,
+  UntitledUiRoute: UntitledUiRoute,
+  MantineBlocksRoute: MantineBlocksRoute,
+  MantineComponentsRoute: MantineComponentsRoute,
+  MuiComponentsRoute: MuiComponentsRoute,
+  MuiTemplatesRoute: MuiTemplatesRoute,
+  ReactAriaComponentsRoute: ReactAriaComponentsRoute,
+  ReactAriaExamplesRoute: ReactAriaExamplesRoute,
+  MantineIndexRoute: MantineIndexRoute,
+  MuiIndexRoute: MuiIndexRoute,
+  ReactAriaIndexRoute: ReactAriaIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
