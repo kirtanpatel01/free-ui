@@ -5,7 +5,7 @@ export function Logo() {
     <Link
       to="/"
       aria-label="free-ui home"
-      className="inline-flex items-center gap-2.5 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-neutral-400"
+      className="inline-flex items-center gap-2.5 outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       <svg
         width="26"
@@ -13,7 +13,7 @@ export function Logo() {
         viewBox="0 0 32 32"
         fill="none"
         aria-hidden="true"
-        className="shrink-0 rounded-[7px]"
+        className="shrink-0 rounded-md"
       >
         <rect width="32" height="32" rx="8" fill="#171717" />
         <rect
@@ -37,7 +37,7 @@ export function Logo() {
         />
         <circle cx="22.5" cy="9.5" r="2" fill="#3B82F6" />
       </svg>
-      <span className="text-base font-semibold tracking-tight text-neutral-900">
+      <span className="text-base font-semibold tracking-tight text-foreground">
         free-ui
       </span>
     </Link>

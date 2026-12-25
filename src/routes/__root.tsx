@@ -1,3 +1,5 @@
+import { CommandMenu } from '#/components/command-menu'
+import { ThemeProvider } from '#/hooks/use-theme'
 import { Outlet, createRootRoute } from '@tanstack/react-router'
 
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
@@ -11,8 +13,9 @@ export const Route = createRootRoute({
 
 function RootComponent() {
   return (
-    <>
+    <ThemeProvider>
       <Outlet />
+      <CommandMenu />
       <TanStackDevtools
         config={{
           position: 'bottom-right',
@@ -24,6 +27,6 @@ function RootComponent() {
           },
         ]}
       />
-    </>
+    </ThemeProvider>
   )
 }

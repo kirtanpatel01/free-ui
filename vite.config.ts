@@ -9,6 +9,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 const config = defineConfig({
   resolve: { tsconfigPaths: true },
+  optimizeDeps: {
+    include: ['@ui-sdk/react/dialog', '@ui-sdk/react/tabs', 'motion/react'],
+  },
   plugins: [
     devtools(),
     tailwindcss(),
