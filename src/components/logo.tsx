@@ -5,7 +5,7 @@ export function Logo() {
     <Link
       to="/"
       aria-label="free-ui home"
-      className="inline-flex items-center gap-2.5 outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      className="inline-flex items-center gap-2.5 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       <svg
         width="26"
@@ -15,14 +15,14 @@ export function Logo() {
         aria-hidden="true"
         className="shrink-0 rounded-md"
       >
-        <rect width="32" height="32" rx="8" fill="#171717" />
+        <rect width="32" height="32" rx="8" className="fill-foreground" />
         <rect
           x="7"
           y="7"
           width="11"
           height="11"
           rx="2.5"
-          stroke="#FAFAFA"
+          className="stroke-background"
           strokeWidth="2"
         />
         <rect
@@ -31,11 +31,10 @@ export function Logo() {
           width="11"
           height="11"
           rx="2.5"
-          fill="#171717"
-          stroke="#FAFAFA"
+          className="fill-foreground stroke-background"
           strokeWidth="2"
         />
-        <circle cx="22.5" cy="9.5" r="2" fill="#3B82F6" />
+        <circle cx="22.5" cy="9.5" r="2.25" className="fill-primary" />
       </svg>
       <span className="text-base font-semibold tracking-tight text-foreground">
         free-ui

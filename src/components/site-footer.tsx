@@ -19,16 +19,16 @@ export function SiteFooter() {
   const { theme, setTheme } = useTheme()
 
   return (
-    <footer className="relative mt-auto overflow-hidden border-t border-border/80 bg-background">
-      <div className="mx-auto max-w-7xl px-4 pt-14 pb-10 md:px-8">
+    <footer className="mt-auto border-t border-border/80 bg-background">
+      <div className="mx-auto max-w-7xl px-4 py-12 md:px-8">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="max-w-xs">
             <Logo />
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Curated index of free React UI components, headless primitives,
-              blocks, and templates.
+              Index of free React UI components, primitives, blocks, and
+              templates linked directly to official documentation.
             </p>
-            <div className="mt-5 inline-flex items-center gap-1 rounded-full bg-muted/80 p-1 ring-1 ring-foreground/5 dark:ring-foreground/10">
+            <div className="mt-5 inline-flex items-center gap-1 rounded-full border border-border/80 bg-muted p-1">
               {themeOptions.map((option) => {
                 const Icon = option.icon
                 const active = theme === option.value
@@ -39,9 +39,9 @@ export function SiteFooter() {
                     onClick={() => setTheme(option.value)}
                     aria-label={`Use ${option.label} theme`}
                     className={cn(
-                      'inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium transition-all',
+                      'inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium transition-colors',
                       active
-                        ? 'bg-background text-foreground shadow-xs ring-1 ring-foreground/5 dark:ring-foreground/10'
+                        ? 'bg-background text-foreground shadow-xs'
                         : 'text-muted-foreground hover:text-foreground',
                     )}
                   >
@@ -90,7 +90,7 @@ export function SiteFooter() {
 
             <div>
               <p className="mb-2.5 font-semibold text-foreground">
-                Blocks &amp; Templates
+                Collections
               </p>
               <ul className="space-y-1.5 text-muted-foreground">
                 <li>
@@ -121,21 +121,6 @@ export function SiteFooter() {
             </div>
           </div>
         </div>
-
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border/70 pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
-          <p>
-            Built with React, TanStack Router, Tailwind CSS v4, Motion, and UI
-            SDK.
-          </p>
-          <p>Direct links to official open-source documentation.</p>
-        </div>
-      </div>
-
-      <div
-        aria-hidden
-        className="pointer-events-none select-none overflow-hidden text-center text-[15vw] leading-[0.82] font-bold tracking-tighter text-foreground/[0.03] dark:text-foreground/[0.04]"
-      >
-        FREE-UI
       </div>
     </footer>
   )
