@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcerternityRouteImport } from './routes/acerternity'
+import { Route as AceternityRouteImport } from './routes/aceternity'
 import { Route as ArkUiRouteImport } from './routes/ark-ui'
 import { Route as BaseUiRouteImport } from './routes/base-ui'
 import { Route as ChakraUiRouteImport } from './routes/chakra-ui'
@@ -36,6 +37,11 @@ const IndexRoute = IndexRouteImport.update({
 const AcerternityRoute = AcerternityRouteImport.update({
   id: '/acerternity',
   path: '/acerternity',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AceternityRoute = AceternityRouteImport.update({
+  id: '/aceternity',
+  path: '/aceternity',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArkUiRoute = ArkUiRouteImport.update({
@@ -122,6 +128,7 @@ const ReactAriaExamplesRoute = ReactAriaExamplesRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/acerternity': typeof AcerternityRoute
+  '/aceternity': typeof AceternityRoute
   '/ark-ui': typeof ArkUiRoute
   '/base-ui': typeof BaseUiRoute
   '/chakra-ui': typeof ChakraUiRoute
@@ -142,6 +149,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/acerternity': typeof AcerternityRoute
+  '/aceternity': typeof AceternityRoute
   '/ark-ui': typeof ArkUiRoute
   '/base-ui': typeof BaseUiRoute
   '/chakra-ui': typeof ChakraUiRoute
@@ -163,6 +171,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/acerternity': typeof AcerternityRoute
+  '/aceternity': typeof AceternityRoute
   '/ark-ui': typeof ArkUiRoute
   '/base-ui': typeof BaseUiRoute
   '/chakra-ui': typeof ChakraUiRoute
@@ -185,6 +194,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/acerternity'
+    | '/aceternity'
     | '/ark-ui'
     | '/base-ui'
     | '/chakra-ui'
@@ -205,6 +215,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/acerternity'
+    | '/aceternity'
     | '/ark-ui'
     | '/base-ui'
     | '/chakra-ui'
@@ -225,6 +236,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/acerternity'
+    | '/aceternity'
     | '/ark-ui'
     | '/base-ui'
     | '/chakra-ui'
@@ -246,6 +258,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AcerternityRoute: typeof AcerternityRoute
+  AceternityRoute: typeof AceternityRoute
   ArkUiRoute: typeof ArkUiRoute
   BaseUiRoute: typeof BaseUiRoute
   ChakraUiRoute: typeof ChakraUiRoute
@@ -278,6 +291,13 @@ declare module '@tanstack/react-router' {
       path: '/acerternity'
       fullPath: '/acerternity'
       preLoaderRoute: typeof AcerternityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aceternity': {
+      id: '/aceternity'
+      path: '/aceternity'
+      fullPath: '/aceternity'
+      preLoaderRoute: typeof AceternityRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ark-ui': {
@@ -398,6 +418,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AcerternityRoute: AcerternityRoute,
+  AceternityRoute: AceternityRoute,
   ArkUiRoute: ArkUiRoute,
   BaseUiRoute: BaseUiRoute,
   ChakraUiRoute: ChakraUiRoute,

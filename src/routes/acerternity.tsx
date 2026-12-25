@@ -1,16 +1,7 @@
-import { LibraryCatalog } from '#/components/library-catalog'
-import { aceternityComponents } from '#/data/aceternity-components'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, redirect } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/acerternity')({
-  component: Aceternity,
+  beforeLoad: () => {
+    throw redirect({ to: '/aceternity', replace: true })
+  },
 })
-
-function Aceternity() {
-  return (
-    <LibraryCatalog
-      items={aceternityComponents}
-      breadcrumbs={[{ label: 'Home', to: '/' }, { label: 'Aceternity UI' }]}
-    />
-  )
-}

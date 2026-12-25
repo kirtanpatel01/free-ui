@@ -127,6 +127,11 @@ body {
 
 @layer base {
   html {
-    @apply font-sans;
+    @apply font-sans scroll-smooth;
   }
+}
+
+input[type='search']::-webkit-search-cancel-button {
+  filter: invert(1) brightness(1.8);
+  cursor: pointer;
 }

@@ -26,7 +26,7 @@ export interface LibraryEntry {
 export const libraries: LibraryEntry[] = [
   {
     name: 'Aceternity UI',
-    to: '/acerternity',
+    to: '/aceternity',
     website: 'https://ui.aceternity.com',
     category: 'Copy-paste',
     componentsCount: aceternityComponents.length,

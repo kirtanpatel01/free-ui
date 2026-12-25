@@ -27,7 +27,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/avatar/image.png"
   },
   {
-    "title": "AvatarGroupNew",
+    "title": "AvatarGroup",
     "url": "https://heroui.com/en/docs/react/components/avatar-group",
     "image": "https://heroui.com/og/react/components/avatar-group/image.png"
   },
@@ -52,7 +52,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/button-group/image.png"
   },
   {
-    "title": "CalendarUpdated",
+    "title": "Calendar",
     "url": "https://heroui.com/en/docs/react/components/calendar",
     "image": "https://heroui.com/og/react/components/calendar/image.png"
   },
@@ -62,14 +62,14 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/card/image.png"
   },
   {
-    "title": "CheckboxGroupUpdated",
-    "url": "https://heroui.com/en/docs/react/components/checkbox-group",
-    "image": "https://heroui.com/og/react/components/checkbox-group/image.png"
-  },
-  {
-    "title": "CheckboxUpdated",
+    "title": "Checkbox",
     "url": "https://heroui.com/en/docs/react/components/checkbox",
     "image": "https://heroui.com/og/react/components/checkbox/image.png"
+  },
+  {
+    "title": "CheckboxGroup",
+    "url": "https://heroui.com/en/docs/react/components/checkbox-group",
+    "image": "https://heroui.com/og/react/components/checkbox-group/image.png"
   },
   {
     "title": "Chip",
@@ -112,7 +112,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/color-swatch-picker/image.png"
   },
   {
-    "title": "ComboBoxNew",
+    "title": "ComboBox",
     "url": "https://heroui.com/en/docs/react/components/combo-box",
     "image": "https://heroui.com/og/react/components/combo-box/image.png"
   },
@@ -247,7 +247,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/progress-circle/image.png"
   },
   {
-    "title": "RadioGroupUpdated",
+    "title": "RadioGroup",
     "url": "https://heroui.com/en/docs/react/components/radio-group",
     "image": "https://heroui.com/og/react/components/radio-group/image.png"
   },
@@ -277,7 +277,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/separator/image.png"
   },
   {
-    "title": "SheetNew",
+    "title": "Sheet",
     "url": "https://heroui.com/en/docs/react/components/sheet",
     "image": "https://heroui.com/og/react/components/sheet/image.png"
   },
@@ -302,17 +302,17 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/surface/image.png"
   },
   {
-    "title": "SwitchUpdated",
+    "title": "Switch",
     "url": "https://heroui.com/en/docs/react/components/switch",
     "image": "https://heroui.com/og/react/components/switch/image.png"
   },
   {
-    "title": "TableUpdated",
+    "title": "Table",
     "url": "https://heroui.com/en/docs/react/components/table",
     "image": "https://heroui.com/og/react/components/table/image.png"
   },
   {
-    "title": "TabsNew",
+    "title": "Tabs",
     "url": "https://heroui.com/en/docs/react/components/tabs",
     "image": "https://heroui.com/og/react/components/tabs/image.png"
   },
@@ -337,7 +337,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/time-field/image.png"
   },
   {
-    "title": "ToastUpdated",
+    "title": "Toast",
     "url": "https://heroui.com/en/docs/react/components/toast",
     "image": "https://heroui.com/og/react/components/toast/image.png"
   },
@@ -357,7 +357,7 @@ export const heroUiComponents: LibraryItem[] = [
     "image": "https://heroui.com/og/react/components/toolbar/image.png"
   },
   {
-    "title": "TooltipUpdated",
+    "title": "Tooltip",
     "url": "https://heroui.com/en/docs/react/components/tooltip",
     "image": "https://heroui.com/og/react/components/tooltip/image.png"
   },
