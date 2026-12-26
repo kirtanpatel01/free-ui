@@ -9,7 +9,8 @@ import {
   useCallback,
   type ChangeEvent,
 } from 'react'
-import { motion } from 'motion/react'
+import { AnimatePresence, motion } from 'motion/react'
+import { X } from 'lucide-react'
 import { cn } from 'cn'
 
 function GooeyFilter({ filterId, blur }: { filterId: string; blur: number }) {
@@ -225,13 +226,45 @@ export function GooeyInput({
               disabled={disabled || !isExpanded}
               placeholder={placeholder}
               className={cn(
-                'h-full min-w-0 flex-1 bg-transparent text-background outline-none',
+                'h-full min-w-0 flex-1 bg-transparent text-background outline-none [&::-webkit-search-cancel-button]:hidden',
                 isExpanded
                   ? 'placeholder:text-background/50 dark:placeholder:text-background/45'
                   : 'pointer-events-none placeholder:text-background/80 dark:placeholder:text-background/70',
                 classNames?.input,
               )}
             />
+            <AnimatePresence initial={false}>
+              {isExpanded && searchText.length > 0 && (
+                <motion.span
+                  key="gooey-clear"
+                  role="button"
+                  tabIndex={0}
+                  aria-label="Clear search"
+                  initial={{ opacity: 0, scale: 0.5 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.5 }}
+                  whileTap={{ scale: 0.9 }}
+                  transition={{ type: 'spring', stiffness: 450, damping: 28 }}
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    setSearchText('')
+                    inputRef.current?.focus()
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      e.stopPropagation()
+                      setSearchText('')
+                      inputRef.current?.focus()
+                    }
+                  }}
+                  className="inline-flex size-5 flex justify-center items-center shrink-0 cursor-pointer text-primary"
+                >
+                  <X className="" />
+                </motion.span>
+              )}
+            </AnimatePresence>
           </button>
         </motion.div>
 

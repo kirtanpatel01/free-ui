@@ -2,15 +2,15 @@ import * as React from 'react'
 import { cn } from '#/lib/utils'
 
 const baseButtonClasses =
-  'inline-flex shrink-0 cursor-pointer items-center justify-center rounded-lg shadow border border-transparent inset-shadow-2xs inset-shadow-orange-300/30 bg-clip-padding font-medium whitespace-nowrap transition-colors outline-none select-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/40 active:translate-y-px disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*="size-"])]:size-4'
+  'inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full shadow border border-transparent inset-shadow-xs bg-clip-padding font-medium whitespace-nowrap transition-all duration-200 ease-in-out outline-none select-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/40 active:translate-y-px disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*="size-"])]:size-4'
 
 const buttonVariantClasses = {
   default:
-    'border-orange-700 bg-linear-to-b from-orange-400 to-orange-600 text-primary-foreground hover:bg-primary/85',
+    'border-primary-border bg-linear-to-b from-primary-subtle to-primary text-primary-foreground inset-shadow-primary-inset hover:from-primary hover:to-primary-hover',
   outline:
-    'border-border inset-shadow-secondary bg-background text-foreground hover:bg-muted hover:text-foreground dark:bg-transparent dark:hover:bg-muted',
+    'border-outline-border bg-linear-to-b from-outline to-outline-subtle text-outline-foreground hover:from-outline-subtle hover:to-outline-hover',
   secondary:
-    'bg-secondary text-secondary-foreground hover:bg-accent hover:text-accent-foreground',
+    'border-secondary-border bg-linear-to-b from-secondary-subtle to-secondary text-secondary-foreground inset-shadow-secondary-inset hover:from-secondary hover:to-secondary-hover',
   ghost: 'text-foreground hover:bg-muted hover:text-foreground',
   destructive:
     'bg-destructive text-destructive-foreground hover:bg-destructive/85',
@@ -18,11 +18,11 @@ const buttonVariantClasses = {
 } as const
 
 const buttonSizeClasses = {
-  default: 'h-9 gap-1.5 px-4',
-  xs: 'h-6 gap-1 px-2 [&_svg:not([class*="size-"])]:size-3',
-  sm: 'h-8 gap-1.5 px-3 text-xs',
-  lg: 'h-10 gap-2 px-5',
-  icon: 'size-9',
+  default: 'h-10 gap-1.5 px-4',
+  xs: 'h-6 gap-1 px-2 [&_svg:not([class*="size-"])]:size-3 text-xs font-light tracking-wide',
+  sm: 'h-8 gap-1.5 px-3 text-sm',
+  lg: 'h-12 gap-2 px-5 text-lg font-medium tracking-wide',
+  icon: 'size-9 border-none',
   'icon-xs': 'size-6 [&_svg:not([class*="size-"])]:size-3',
   'icon-sm': 'size-8',
   'icon-lg': 'size-10',

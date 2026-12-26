@@ -12,10 +12,27 @@
   --card-foreground: oklch(0.141 0.005 285.823);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.141 0.005 285.823);
-  --primary: oklch(70.5% 0.213 47.604);
-  --primary-foreground: oklch(98% 0.016 73.684);
-  --secondary: oklch(0.967 0.001 286.375);
-  --secondary-foreground: oklch(0.21 0.006 285.885);
+
+  --primary: var(--color-orange-500);
+  --primary-subtle: var(--color-orange-400);
+  --primary-hover: var(--color-orange-600);
+  --primary-foreground: var(--color-zinc-800);
+  --primary-border: var(--color-orange-700);
+  --primary-inset: var(--color-orange-300);
+
+  --secondary: var(--color-zinc-900);
+  --secondary-foreground: var(--color-zinc-50);
+  --secondary-subtle: var(--color-zinc-700);
+  --secondary-hover: var(--color-zinc-950);
+  --secondary-border: var(--color-zinc-950);
+  --secondary-inset: var(--color-zinc-600);
+
+  --outline: var(--color-white);
+  --outline-foreground: var(--color-zinc-900);
+  --outline-border: var(--color-zinc-400);
+  --outline-subtle: var(--color-zinc-50);
+  --outline-hover: var(--color-zinc-100);
+
   --muted: oklch(0.967 0.001 286.375);
   --muted-foreground: oklch(0.552 0.016 285.938);
   --accent: oklch(0.92 0.004 286.32);
@@ -35,10 +52,26 @@
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.15 0.005 285.823);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(70.5% 0.213 47.604);
-  --primary-foreground: oklch(98% 0.016 73.684);
-  --secondary: oklch(0.22 0.005 286.033);
-  --secondary-foreground: oklch(0.985 0 0);
+
+  --primary: var(--color-orange-700);
+  --primary-subtle: var(--color-orange-500);
+  --primary-hover: var(--color-orange-700);
+  --primary-foreground: var(--color-zinc-900);
+  --primary-border: var(--color-orange-700);
+  --primary-inset: var(--color-orange-400);
+
+  --secondary: var(--color-zinc-100);
+  --secondary-foreground: var(--color-zinc-900);
+  --secondary-subtle: var(--color-zinc-200);
+  --secondary-hover: var(--color-zinc-200);
+  --secondary-border: var(--color-zinc-300);
+  --secondary-inset: var(--color-zinc-50);
+
+  --outline: transparent;
+  --outline-foreground: var(--color-zinc-100);
+  --outline-border: var(--color-zinc-700);
+  --outline-subtle: var(--color-zinc-900);
+  --outline-hover: var(--color-zinc-800);
   --muted: oklch(0.2 0.005 286.033);
   --muted-foreground: oklch(0.68 0.015 286.067);
   --accent: oklch(0.25 0.007 286.033);
@@ -57,10 +90,26 @@
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
+
   --color-primary: var(--primary);
+  --color-primary-subtle: var(--primary-subtle);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-border: var(--primary-border);
+  --color-primary-inset: var(--primary-inset);
+  --color-primary-hover: var(--primary-hover);
+
   --color-secondary: var(--secondary);
+  --color-secondary-subtle: var(--secondary-subtle);
+  --color-secondary-hover: var(--secondary-hover);
   --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-border: var(--secondary-border);
+  --color-secondary-inset: var(--secondary-inset);
+  --color-outline: var(--outline);
+  --color-outline-subtle: var(--outline-subtle);
+  --color-outline-hover: var(--outline-hover);
+  --color-outline-foreground: var(--outline-foreground);
+  --color-outline-border: var(--outline-border);
+
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
@@ -89,9 +138,13 @@ body {
   html {
     @apply font-sans scroll-smooth;
   }
-}
 
-input[type='search']::-webkit-search-cancel-button {
-  filter: invert(1) brightness(1.8);
-  cursor: pointer;
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
 }

@@ -21,7 +21,7 @@ export function PreviewImage({
       <div
         data-slot="preview-image"
         className={cn(
-          'flex aspect-[1200/630] w-full items-center justify-center border-b border-border/70 bg-muted/50 px-4 text-center',
+          'flex aspect-[1200/630] w-full items-center justify-center rounded-xl border-b border-border/70 bg-muted/50 px-4 text-center',
           className,
         )}
       >
@@ -36,7 +36,7 @@ export function PreviewImage({
     <div
       data-slot="preview-image"
       className={cn(
-        'aspect-[1200/630] w-full overflow-hidden border-b border-border/70 bg-muted/50',
+        'aspect-[1200/630] w-full overflow-hidden rounded-t-xl bg-muted/50',
         className,
       )}
     >
@@ -49,7 +49,7 @@ export function PreviewImage({
         decoding="async"
         onError={() => setFailed(true)}
         className={cn(
-          'size-full transition-transform duration-300 group-hover:scale-[1.02]',
+          'size-full rounded-t-xl transition-transform duration-300',
           src.includes('assets.aceternity.com')
             ? 'object-cover'
             : 'object-contain',
